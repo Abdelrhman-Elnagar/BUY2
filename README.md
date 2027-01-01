@@ -151,14 +151,39 @@ The implementation is planned in the following stages:
 8. Supporting Modules
 9. Testing & Deployment
 
+## Project Scope
+
+BUY2 is being developed incrementally, starting with the frontend application using mock data. The backend and database will be implemented in a later phase.
+
+### Current Development Scope
+
+- Build the user interface using Next.js and TypeScript.
+- Implement reusable components and feature-based architecture.
+- Develop application pages and user interactions.
+- Use mock data to simulate API responses and business scenarios.
+- Organize services and data access to support future backend integration.
+
+### Future Development Scope
+
+- Build the backend using ASP.NET Core Web API and C#.
+- Implement PostgreSQL database and Entity Framework Core.
+- Develop RESTful APIs based on the planned API contracts.
+- Implement authentication, authorization, and business logic.
+- Replace mock data services with real API integrations.
+
+
 ## Project Status
 
-**Current Status:** Analysis & System Design Completed (Initial Draft)
+**Current Status:** Frontend Development – Mock Data Phase
 
-The project is currently in the planning stage. Requirements, business rules, database design, API contracts, architecture, and technical decisions have been documented at an initial level.
+The project is currently focused on frontend development. All data is simulated using mock data, with the frontend architecture designed to support future integration with the ASP.NET Core backend.
 
-Implementation will begin after reviewing the remaining open business decisions and finalizing the project blueprint.
+Backend development, database implementation, and API integration are planned for subsequent phases.
 
-## License
+## Project Status
 
-This project is currently under development. Licensing details will be added later.
+Current Status: Frontend Development – Mock Data Phase
+
+The project is currently focused on frontend development. All data is simulated using mock data, with the frontend architecture designed to support future integration with the ASP.NET Core backend.
+
+Backend development, database implementation, and API integration are planned for subsequent phases.
